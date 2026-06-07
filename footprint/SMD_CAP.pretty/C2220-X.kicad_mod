@@ -1,0 +1,234 @@
+(footprint "C2220-X"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4.1 0)
+		(layer "F.SilkS")
+		(uuid "27f99f70-81a1-4aff-82ca-00c7102fe447")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e4d2652-9bdf-4b66-9303-a6c11dfdea3a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95b9073c-3c53-4fb3-8005-3e56e3c91e5c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d67f1091-5ba8-4fe9-a146-7dd5a429b5d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.935 -3.085)
+		(end -1.141 -3.085)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ba317f1-1cc6-4e6b-bc98-9ea7ed1fe1aa")
+	)
+	(fp_line
+		(start -3.928 3.094)
+		(end -1.079 3.094)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8be5bd3-f43b-4f5c-a755-6fb9992c05b3")
+	)
+	(fp_line
+		(start 1.079 -3.094)
+		(end 3.928 -3.094)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0203b875-4da2-4251-b27d-e208acedb871")
+	)
+	(fp_line
+		(start 1.141 3.085)
+		(end 3.935 3.085)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "59d6d5e0-efad-451b-8209-1609892d9f2f")
+	)
+	(fp_arc
+		(start -3.927881 3.093825)
+		(mid -4.999997 0.005541)
+		(end -3.934729 -3.085111)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b46d66c0-1182-4d79-aa59-13f1c989641f")
+	)
+	(fp_arc
+		(start 3.927881 -3.093825)
+		(mid 4.999997 -0.005541)
+		(end 3.934729 3.085111)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c21a486f-2999-408d-907d-a7ee6456c014")
+	)
+	(fp_rect
+		(start -4.99 -3.09)
+		(end 5 3.09)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "06342c11-c983-4fb2-8666-95f78afc368a")
+	)
+	(fp_line
+		(start -3.94 -3.09)
+		(end -1.146 -3.09)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b8c87d86-7633-4689-92a4-c8bbb21ec180")
+	)
+	(fp_line
+		(start -3.933 3.089)
+		(end -1.084 3.089)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4867fd64-e2b4-431e-9647-679e509eb01c")
+	)
+	(fp_line
+		(start 1.074 -3.099)
+		(end 3.923 -3.099)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c71c9919-c97d-488e-ab2a-1c01186a8cd5")
+	)
+	(fp_line
+		(start 1.136 3.08)
+		(end 3.93 3.08)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4f27ece4-f5a3-4564-b571-3a2f03507cd6")
+	)
+	(fp_arc
+		(start -3.932881 3.088825)
+		(mid -5.004997 0.000541)
+		(end -3.939729 -3.090111)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "adf69394-99ed-4ca3-b130-1780104c803e")
+	)
+	(fp_arc
+		(start 3.922881 -3.098825)
+		(mid 4.994997 -0.010541)
+		(end 3.929729 3.080111)
+		(stroke
+			(width 0.203)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "793585f0-f3e6-42b9-bc31-b73ceff39988")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "14814a1d-e91c-491e-abd6-4017d8e5a4f1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.8 0)
+		(size 2 5.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "33170226-abbd-41e3-8b0e-a36cac4199ff")
+	)
+	(pad "2" smd rect
+		(at 2.8 0)
+		(size 2 5.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1856aa95-857a-41c6-a8bb-2b85e30fa767")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/ALTIUM_EMBEDDED_MODELS/User Library-CAPC5750.STEP"
+		(offset
+			(xyz 0.0635 0.0635 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 0)
+		)
+	)
+	(model "${TB_3D_DIR}/Capacitor_SMD/C2220.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

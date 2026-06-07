@@ -1,0 +1,178 @@
+(footprint "CX 18*10"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -6.15 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8bea4b1c-e47b-4c4f-831d-dc18b172e42b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "0.1uF/275V"
+		(at -0.05 -0.05 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "edbc7eab-3020-4210-881d-4f9596c8d420")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "519cbb2e-19a7-4834-a382-f8da4d784871")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f949806a-02c0-4714-9651-5109c83c89ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2bf0a16-a7a6-4461-8714-4bde8e6e1e79")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2.54 0)
+		(end -0.604 0)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "28dad726-2432-48bb-95ac-8a34a52278a3")
+	)
+	(fp_line
+		(start -0.508 1.27)
+		(end -0.508 -1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f784b77-7654-42d2-8e4b-403349fd5c7a")
+	)
+	(fp_line
+		(start 0.508 0)
+		(end 2.54 0)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "26058bcf-77cd-47b7-ad22-9ba87ade7d71")
+	)
+	(fp_line
+		(start 0.508 1.27)
+		(end 0.508 -1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "072e25d4-4989-4b46-9061-c3dcc28dd335")
+	)
+	(fp_rect
+		(start -9 -5)
+		(end 9 5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "d18f9d22-3fce-4389-ac3b-7df49437ab30")
+	)
+	(fp_line
+		(start -0.5 0)
+		(end 0.5 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "53f3ed5b-89cf-418d-bd82-993530d020d1")
+	)
+	(fp_line
+		(start 0 0.5)
+		(end 0 -0.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "b32061b9-a689-428a-9176-0ebd482bb649")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -0.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "bfbf29d7-5b04-4176-ba6b-20dbabbf255b")
+	)
+	(pad "1" thru_hole circle
+		(at -7.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "b71812dd-72d1-418c-a062-f56ec2072d9a")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "4b0eafbd-ce8f-4eae-b631-056447b4de61")
+	)
+	(model "${TB_3D_DIR}/Capacitor_THT/CX_10x13x11-2.STEP"
+		(offset
+			(xyz 0 -2.5 5.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

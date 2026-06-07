@@ -1,0 +1,224 @@
+(footprint "SQ1212-L"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.05 -13.475 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "29dd9ca2-d99a-462b-9b50-ac76cd70ca68")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SQ1212-L"
+		(at -0.05 -11.975 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f5c4d7f0-3fd1-4816-9c7b-a3635564c398")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at -0.05 -12.975 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e83794d1-a7fa-446c-a927-eb0bb585c504")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -0.05 -12.975 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9117389-1e40-47ca-8031-ea861491ba37")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -0.05 -12.975 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "db6494c9-a1f2-4e76-bc89-9a726d2b7bfb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -8.5 -5.5)
+		(end 8.5 5.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "bdbf4b5d-f354-4b5c-a9fb-96d78f51d9df")
+	)
+	(fp_arc
+		(start -5.525 -2.03922)
+		(mid -4.81789 -1.33211)
+		(end -5.525 -0.625)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ea1d2d97-26ba-48df-82fe-234e7467bf5c")
+	)
+	(fp_arc
+		(start -5.525 -0.63922)
+		(mid -4.81789 0.06789)
+		(end -5.525 0.775)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bbb5a254-26e9-412d-8741-ae4c3ed32e2f")
+	)
+	(fp_arc
+		(start -5.525 0.76078)
+		(mid -4.81789 1.46789)
+		(end -5.525 2.175)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52216bcb-bfd3-41fa-acba-6454f1c70715")
+	)
+	(fp_arc
+		(start 5.45711 -0.68578)
+		(mid 4.75 -1.39289)
+		(end 5.45711 -2.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3dcb37c2-2c74-4998-b7f5-da2442555607")
+	)
+	(fp_arc
+		(start 5.45711 0.71422)
+		(mid 4.75 0.00711)
+		(end 5.45711 -0.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "528bb7f2-6a3b-41b0-9b03-7d35677f4d8e")
+	)
+	(fp_arc
+		(start 5.45711 2.11422)
+		(mid 4.75 1.40711)
+		(end 5.45711 0.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85a98197-b76a-4aa8-93af-c610004076b3")
+	)
+	(fp_circle
+		(center -5.525 1.46789)
+		(end -5.625 1.46789)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "931680cd-41e8-4100-b70a-1e6f600b7730")
+	)
+	(fp_circle
+		(center 5.45711 1.40711)
+		(end 5.55711 1.40711)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "cb54f8d0-c186-49cc-a873-dcf96cdedde8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.05 -10.475 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "26ec0e32-84c4-4abc-b2f1-00f0f67bf7e2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -5.5 4)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f087b50f-2eba-4b3f-be7d-3ae7d5cd7915")
+	)
+	(pad "2" thru_hole circle
+		(at -5.5 -4)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1622f91a-4bab-4dc8-9a04-50c1a4fc77b8")
+	)
+	(pad "3" thru_hole circle
+		(at 5.5 4)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ac7d28af-352c-4525-8bb7-7a1b235f5f72")
+	)
+	(pad "4" thru_hole circle
+		(at 5.5 -4)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "84c420ba-c443-4fe8-bdae-eb155af641db")
+	)
+	(model "${TB_3D_DIR}/Inductor_THT/FQ1212VS Flat wire common mode choke.STEP"
+		(offset
+			(xyz 0 0 3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

@@ -1,0 +1,257 @@
+(footprint "RES-TH_L11.0-W4.6-P7.5-D0.80-S2.6"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.207 0)
+		(layer "F.SilkS")
+		(uuid "b885209d-b13c-4055-8ab0-08364a8776cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(property "Value" "std:9ae08b4778244b0a8b21956596b278b7"
+		(at 0 -0.667 0)
+		(layer "F.Fab")
+		(uuid "c60983b4-69e5-44b5-9111-1578b911783e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fab492d2-ef69-470f-aced-ebfd854d405c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6f79b6b-f173-46bf-a316-84058ebb46e8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a02466ff-6388-4474-9049-875b46457deb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.588 -2.286)
+		(end -5.588 2.286)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ae7aef0-3f29-46ae-86c8-065b67bb79c0")
+	)
+	(fp_line
+		(start -5.588 2.286)
+		(end 2.857 2.286)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4de11acb-5439-429c-b157-75add2d08cb7")
+	)
+	(fp_line
+		(start -4.643 -2.286)
+		(end -5.588 -2.286)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a9fae4e2-50cd-49bd-9f21-8b0814447644")
+	)
+	(fp_line
+		(start -3.81 0)
+		(end 3.81 0)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "de1d019d-a1b9-49ea-b0cb-5066b21437e2")
+	)
+	(fp_line
+		(start -3.302 1.524)
+		(end -0.762 1.524)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21c05711-d0f6-4738-af27-2fd78d7cf669")
+	)
+	(fp_line
+		(start -0.762 1.524)
+		(end 3.048 -2.286)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6e720b2e-9a59-4101-8128-f18f5153dfeb")
+	)
+	(fp_line
+		(start 4.643 2.286)
+		(end 5.588 2.286)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2825b524-9c42-45e8-87eb-b6f6962109da")
+	)
+	(fp_line
+		(start 5.588 -2.286)
+		(end -2.857 -2.286)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf3fe570-2856-4b07-846c-f9e114222bd9")
+	)
+	(fp_line
+		(start 5.588 2.286)
+		(end 5.588 -2.286)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "faaa0cef-b048-4168-acc6-878ed31ba071")
+	)
+	(fp_circle
+		(center -5.5 -2.3)
+		(end -5.47 -2.3)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "069045c0-aae6-43eb-9eab-e9bdfa5b6fc6")
+	)
+	(fp_circle
+		(center -3.75 -1.3)
+		(end -3.55 -1.3)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "44d69a20-4532-42d7-a343-6ea7d5f6e782")
+	)
+	(fp_circle
+		(center 3.75 1.3)
+		(end 3.95 1.3)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "12593c50-1473-4627-ab85-ff67475dd464")
+	)
+	(fp_line
+		(start -5.5 -2.3)
+		(end 5.5 -2.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a41760c2-3d82-4a5c-a80c-2fc734647aac")
+	)
+	(fp_line
+		(start -5.5 2.3)
+		(end -5.5 -2.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a0175a9a-c947-402a-b6c0-5bd695d6bbbd")
+	)
+	(fp_line
+		(start 5.5 -2.3)
+		(end 5.5 2.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "41a764d6-d088-4498-b9a9-9704e62d3005")
+	)
+	(fp_line
+		(start 5.5 2.3)
+		(end -5.5 2.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "79fbd46f-f689-4e14-803c-b321511617d6")
+	)
+	(pad "1" thru_hole circle
+		(at -3.75 -1.3)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e0dc472d-683a-4620-bab2-0411708023fd")
+	)
+	(pad "2" thru_hole circle
+		(at 3.75 1.3)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "63518b10-ed62-4915-be83-9dd48efedbd4")
+	)
+	(model "${TB_3D_DIR}/Resistor_THT/RES-TH_L11.0-W4.6-P7.5-D0.80-S2.6.wrl"
+		(offset
+			(xyz 0 0 7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,142 @@
+(footprint "AudioJacket-6.35"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.25 -7.75 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "18c01542-57b0-4d19-b8c3-0a1d4418ed35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "AudioJacket-6.35"
+		(at 0.25 -6.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "56949b75-5362-4bb4-8719-d1b69642481c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0.25 -7.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01ec24f9-d064-4b05-89f1-dbaceeed2825")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0.25 -7.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94898305-c441-494a-952e-84a02ccc8293")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0.25 -7.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9782b90c-ab88-498b-8b8c-740ee947afa1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -12.5 -7)
+		(end 12.5 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "88c27354-048b-43a2-b910-4e140cea2364")
+	)
+	(fp_rect
+		(start -12.5 -7)
+		(end 12.5 7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "89e48ed9-552c-4908-b9de-f0ffac1a85c9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.25 -4.75 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e086289c-f40f-458a-b7b7-c0d8e8510139")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at -5 0)
+		(size 3.2 2)
+		(drill oval 2.2 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "99d2e823-486a-4082-b64a-120db4aecd36")
+	)
+	(pad "2" thru_hole oval
+		(at 10 -2.5)
+		(size 3.2 2)
+		(drill oval 2.2 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "d0726765-bb67-46fc-b4af-d3d5b89ecf3e")
+	)
+	(pad "3" thru_hole oval
+		(at 10 2.5)
+		(size 3.2 2)
+		(drill oval 2.2 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "0373f201-7d6b-4487-9715-b4daea53fb70")
+	)
+	(model "${TB_3D_DIR}/Connector/音频接口.STEP"
+		(offset
+			(xyz 12.25 5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 180)
+		)
+	)
+)

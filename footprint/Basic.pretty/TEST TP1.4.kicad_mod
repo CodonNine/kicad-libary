@@ -1,0 +1,126 @@
+(footprint "TEST TP1.4"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.2 -2.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b09a5825-3992-4295-bf2a-b140e7bc4789")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d09a2d48-a914-4a7c-92e4-4a6225e1091f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7564c1c8-bfb2-48cb-aa42-79c51812a17e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c62be295-cb45-4da0-bc04-e4a45b2c4f21")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "988707eb-6bd8-4e04-aadb-c75b7edbde18")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -1.778 -1.524)
+		(end 1.778 -1.524)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8d7b0f1a-cf0e-4d7e-bd4b-2d755c2c18ce")
+	)
+	(fp_line
+		(start -1.778 1.524)
+		(end -1.778 -1.524)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1bfec0d-5378-4a09-81a0-b897f1bf54a2")
+	)
+	(fp_line
+		(start -1.778 1.524)
+		(end 1.778 1.524)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2df6d363-4707-4f1f-b0ed-b173bec4aa66")
+	)
+	(fp_line
+		(start 1.778 1.524)
+		(end 1.778 -1.524)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f29b80f8-c24b-4883-a510-e0155e23b49d")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 270)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d8f0c2b0-728c-4d7b-9eee-1c2a088d1bd5")
+	)
+	(model "${TB_3D_DIR}/TEST 3.5R_B.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
